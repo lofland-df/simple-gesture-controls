@@ -1,0 +1,6 @@
+# Gesture Launcher dependencies
+# Python: 3.9 or newer. Developed and tested on 3.12.
+# Versions below are the ones this was tested with; the upper bounds guard against
+# breaking changes in a future major release.
+mediapipe>=1.5.0,<2
+opencv-python>=5.1,<6

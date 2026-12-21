@@ -1,0 +1,32 @@
+{
+  "camera_index": 0,
+  "min_confidence": 0.6,
+  "wake_required": false,
+  "wake_gesture": "Open_Palm",
+  "wake_hold_seconds": 1.5,
+  "armed_seconds": 6,
+  "action_hold_seconds": 0.8,
+  "cooldown_seconds": 4,
+  "window_gestures": true,
+  "window_seq_hold_seconds": 0.25,
+  "window_seq_window_seconds": 1.5,
+  "window_cooldown_seconds": 2,
+  "altab": true,
+  "altab_enter_seconds": 0.28,
+  "altab_grace_seconds": 0.2,
+  "altab_timeout_seconds": 10,
+  "altab_lean_deadzone": 0.07,
+  "altab_full_lean": 0.15,
+  "altab_repeat_slow": 0.5,
+  "altab_repeat_fast": 0.18,
+  "altab_min_gap_seconds": 0.12,
+  "altab_together_ratio": 1.6,
+  "actions": {
+    "Victory": "brave",
+    "Three": "app:Twitch",
+    "Four": "app:Chatgpt",
+    "OK": "app:Claude",
+    "Thumb_Up": "app:YouTube",
+    "Thumb_Down": "app:Spotify"
+  }
+}
