@@ -218,6 +218,7 @@ tempCodeRunnerFile.py
 marimo/_static/
 marimo/_lsp/
 __marimo__/
-
+config.json
+gesture_recognizer.task
 # Streamlit
 .streamlit/secrets.toml
